@@ -1,0 +1,11 @@
+index , Name , age , Ph_number , email , group
+0 , bibek roy , 21 , 9876543210 , bibek21@gmail.com , office
+1 , rahul das , 22 , 9123456780 , rahul22@gmailcom , office
+2 , bibek agarwal , 25 , 7816498230 , bibgar123@gmail.com , office
+3 , sneha ghosh , 27 , 9987652345 , snehaghosh998@gmail.com , home
+4 , amit roy , 28 , 9045873436 , amit2854tt@gmail.com , home
+5 , amit das , 34 , 8967968206 , amitdas28et@gmail.com , office
+6 , priya mukhurjee  , 29 , 9345678901 , priyamukhurjee24@gmailcom , home
+7 , rohan jana , 24 , 9871234567 , rohanjana24@gmail.com , home
+8 , shouradip sarkar  , 39 , 8768500081 , souradipsarkar345@gmail.com , office
+9 , dipanjan jana , 50 , 9635007948 , dipanjanjana765@gmail.com , office
